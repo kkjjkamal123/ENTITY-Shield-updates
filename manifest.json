@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "issued": "2026-12-19T11:55:18Z",
+ "issued": "2026-12-19T11:58:23Z",
  "pack": {
   "version": 1,
   "url": "threat_pack-1.json",
@@ -14,7 +14,7 @@
  "app": {
   "versionCode": 514,
   "versionName": "0.5.6",
-  "url": "https://github.com/kkjjkamal123/ENTITY-Shield/releases/download/v0.5.6/ENTITY-Shield-0.5.6.apk",
+  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.5.6/ENTITY-Shield-0.5.6.apk",
   "sha256": "eb0a3ebbfa1803b9e1f333b5d0819897495febd9c0206c09d3eb5a8243cd966a",
   "bytes": 20280708,
   "minSdk": 29,
