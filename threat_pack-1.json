@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "version": 1,
+  "date": "2026-12-18",
+  "notes": {
+    "en": "Base pack: screen-sharing app requests, eSIM swap requests, official sites, remote-control apps.",
+    "hi": "बेस पैक: स्क्रीन शेयर ऐप माँगने वाले मैसेज, eSIM बदलवाने वाले मैसेज, आधिकारिक साइटें, रिमोट कंट्रोल ऐप।"
+  },
+  "cues": [
+    {
+      "id": "remote_app_request",
+      "pattern": "\\b(?:install|download|open|tell|give|send|read out)\\b[^.!?\\n]{0,40}(?:any ?desk|team ?viewer|quick ?support|rust ?desk|airdroid|एनीडेस्क)|(?:any ?desk|team ?viewer|quick ?support|rust ?desk|airdroid|एनीडेस्क)[^.!?\\n।]{0,60}(?:\\b(?:code|id|install|download)\\b|इंस्टॉल|डाउनलोड|कोड)|\\bshare (?:your |the )?screen\\b|स्क्रीन शेयर कर",
+      "band": "SCAM",
+      "registered_too": true,
+      "family": "REMOTE",
+      "sign": {
+        "en": "asks you to install a screen-sharing app, which lets a scammer watch and control your phone",
+        "hi": "यह स्क्रीन शेयर करने वाला ऐप इंस्टॉल करवाना चाहता है, जिससे धोखेबाज़ आपका फ़ोन देख और चला सकता है"
+      },
+      "source": "I4C, RBI and NPCI advisories on AnyDesk/TeamViewer frauds",
+      "unless": "\\bnever\\b|\\bdo not\\b|\\bdon'?t\\b|\\bno need\\b|\\bbeware\\b|\\balert\\b|कभी नहीं|न करें|सावधान"
+    },
+    {
+      "id": "esim_swap",
+      "pattern": "\\be-?sim\\b[^\\n]{0,80}\\b(?:activat|convert|upgrad|switch|request|otp|code|link|call)|(?:activat|convert|upgrad|switch)[^\\n]{0,40}\\be-?sim\\b",
+      "band": "UNCERTAIN",
+      "registered_too": false,
+      "family": "OTP",
+      "sign": {
+        "en": "asks you to move your number to an eSIM, a way to take over your number and its OTPs",
+        "hi": "यह आपका नंबर eSIM पर ले जाने को कहता है, जिससे आपका नंबर और उसके OTP छीने जा सकते हैं"
+      },
+      "source": "Police and operator warnings on eSIM swap fraud",
+      "unless": "\\bnever\\b|\\bdo not\\b|\\bdon'?t\\b|\\bno need\\b|\\bbeware\\b|\\balert\\b|कभी नहीं|न करें|सावधान"
+    }
+  ],
+  "domains": [],
+  "remote_apps": [
+    "com.anydesk.anydeskandroid",
+    "com.teamviewer.quicksupport.market",
+    "com.teamviewer.host.market",
+    "com.carriez.flutter_hbb",
+    "com.sand.airdroid",
+    "com.zoho.assist.agent"
+  ],
+  "official_sites": [
+    {
+      "pattern": "challan|\\brto\\b|parivahan|traffic|चालान",
+      "site": "echallan.parivahan.gov.in"
+    },
+    {
+      "pattern": "india ?post|speed ?post|डाक",
+      "site": "www.indiapost.gov.in"
+    },
+    {
+      "pattern": "income ?tax|\\bitr\\b|tax refund|\\bpan (?:card|number)\\b|आयकर",
+      "site": "www.incometax.gov.in"
+    },
+    {
+      "pattern": "\\bepfo?\\b|\\buan\\b|provident fund",
+      "site": "www.epfindia.gov.in"
+    },
+    {
+      "pattern": "aadhaa?r|uidai|आधार",
+      "site": "uidai.gov.in"
+    },
+    {
+      "pattern": "\\btrai\\b|sim card|\\be-?sim\\b|sanchar|सिम",
+      "site": "sancharsaathi.gov.in"
+    }
+  ]
+}
