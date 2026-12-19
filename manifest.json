@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "issued": "2026-12-19T11:58:23Z",
+ "issued": "2026-12-19T17:29:55Z",
  "pack": {
   "version": 1,
   "url": "threat_pack-1.json",
@@ -12,16 +12,16 @@
   }
  },
  "app": {
-  "versionCode": 514,
-  "versionName": "0.5.6",
-  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.5.6/ENTITY-Shield-0.5.6.apk",
-  "sha256": "eb0a3ebbfa1803b9e1f333b5d0819897495febd9c0206c09d3eb5a8243cd966a",
-  "bytes": 20280708,
+  "versionCode": 515,
+  "versionName": "0.5.7",
+  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.5.7/ENTITY-Shield-0.5.7.apk",
+  "sha256": "6251129ea8cca261af8977f1d2b634f6bb0f8e1d09781ba372570f6074754e54",
+  "bytes": 20280712,
   "minSdk": 29,
   "critical": false,
   "notes": {
-   "en": "Chat, call and QR guards, family alerts and a weekly report.",
-   "hi": "चैट, कॉल और QR गार्ड, परिवार अलर्ट और साप्ताहिक रिपोर्ट।"
+   "en": "Fewer false alarms: email addresses and links on the sender's own domain are no longer misread, and Shield Home no longer reports the phone's own tripwire as open ADB.",
+   "hi": "कम ग़लत चेतावनियाँ: ईमेल पते और भेजने वाले के अपने डोमेन के लिंक अब ग़लत नहीं पढ़े जाते, और Shield Home फ़ोन के अपने ट्रिपवायर को खुला ADB नहीं बताता।"
   }
  }
 }
