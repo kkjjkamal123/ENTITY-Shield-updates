@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "issued": "2026-12-19T17:36:30Z",
+ "issued": "2026-12-26T15:55:55Z",
  "pack": {
   "version": 1,
   "url": "threat_pack-1.json",
@@ -12,16 +12,16 @@
   }
  },
  "app": {
-  "versionCode": 516,
-  "versionName": "0.5.8",
-  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.5.8/ENTITY-Shield-0.5.8.apk",
-  "sha256": "7531ef2b22a3839687e1db556fe381e6c70bc69620ee7c0dc36dbf1ab7f56c31",
-  "bytes": 20280712,
+  "versionCode": 517,
+  "versionName": "0.5.9",
+  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.5.9/ENTITY-Shield-0.5.9.apk",
+  "sha256": "361c88eb97ac32bca8a7bafda6b695e48d18455303f7fd182352c02cfe3b5ea5",
+  "bytes": 20418536,
   "minSdk": 29,
   "critical": false,
   "notes": {
-   "en": "Shield Home now shows only the devices connected right now. Devices that left the Wi-Fi move to Past connections with the time they were last seen.",
-   "hi": "Shield Home अब सिर्फ़ अभी जुड़े डिवाइस दिखाता है। Wi-Fi से गए डिवाइस आख़िरी बार देखे जाने के समय के साथ \"पहले जुड़े डिवाइस\" में चले जाते हैं।"
+   "en": "Harmless mail, chats and shared links stay quiet, while Shield catches more real scams than before. Screens are smoother, memory use is lower, and call warnings have their own steps.",
+   "hi": "सामान्य मेल, चैट और शेयर किए गए लिंक पर अब बेवजह चेतावनी नहीं आती, और Shield पहले से ज़्यादा असली धोखे पकड़ता है। स्क्रीन ज़्यादा स्मूद हैं, मेमोरी कम लगती है, और कॉल की चेतावनी में अपने अलग कदम हैं।"
   }
  }
 }
