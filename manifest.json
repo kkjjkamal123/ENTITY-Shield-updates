@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "issued": "2026-12-27T17:30:20Z",
+ "issued": "2026-12-27T18:03:43Z",
  "pack": {
   "version": 1,
   "url": "threat_pack-1.json",
@@ -12,16 +12,16 @@
   }
  },
  "app": {
-  "versionCode": 519,
-  "versionName": "0.6.1",
-  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.6.1/ENTITY-Shield-0.6.1.apk",
-  "sha256": "2608b97b5b734b80761b57b9d623a8bde4112fadd66367d5543234e46d87e314",
+  "versionCode": 520,
+  "versionName": "0.6.2",
+  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.6.2/ENTITY-Shield-0.6.2.apk",
+  "sha256": "ef663ff3d1c5ada8a84a6b334e64448b8d2271687803ae00fea49e2f6e802a34",
   "bytes": 20418436,
   "minSdk": 29,
   "critical": false,
   "notes": {
-   "en": "Call Guard and the QR code check are gone, so Shield no longer looks at incoming calls. Home now counts four guards: SMS, Network, Link, and Chat & Email. Your earlier alerts stay as they are.",
-   "hi": "कॉल गार्ड और QR कोड जाँच हटा दिए गए हैं, इसलिए Shield अब आने वाली कॉल नहीं देखता। होम पर अब चार गार्ड गिने जाते हैं: SMS, नेटवर्क, लिंक, और चैट व ईमेल। आपके पुराने अलर्ट वैसे ही रहेंगे।"
+   "en": "Home now opens with what Shield did for you: the scams it caught and the scam sites it stopped in the last 30 days, and what each one was after. Only real catches count. Share it with one tap.",
+   "hi": "होम अब सबसे ऊपर बताता है कि Shield ने आपके लिए क्या किया: पिछले 30 दिनों में पकड़े गए धोखे, रोकी गई धोखे वाली साइटें और हर एक का निशाना। सिर्फ़ असली मामले गिने जाते हैं। एक टैप में शेयर करें।"
   }
  }
 }
