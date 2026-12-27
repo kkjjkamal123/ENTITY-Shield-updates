@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "issued": "2026-12-27T04:25:32Z",
+ "issued": "2026-12-27T17:30:20Z",
  "pack": {
   "version": 1,
   "url": "threat_pack-1.json",
@@ -12,16 +12,16 @@
   }
  },
  "app": {
-  "versionCode": 518,
-  "versionName": "0.6.0",
-  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.6.0/ENTITY-Shield-0.6.0.apk",
-  "sha256": "d19b607d1d176340a458db01b2d919ee407a3d8cfccc898e8e4eb939f2bdddde",
-  "bytes": 20434920,
+  "versionCode": 519,
+  "versionName": "0.6.1",
+  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.6.1/ENTITY-Shield-0.6.1.apk",
+  "sha256": "2608b97b5b734b80761b57b9d623a8bde4112fadd66367d5543234e46d87e314",
+  "bytes": 20418436,
   "minSdk": 29,
   "critical": false,
   "notes": {
-   "en": "Your Mac can now help look after this phone: turn on \"Settings from the Mac\" in Network, Shield Home, and switch guards from the ENTITY Shield app on your Mac. It stays off until you turn it on. The numbers in This week now add up.",
-   "hi": "अब आपका Mac इस फ़ोन की देखभाल में मदद कर सकता है: Network, Shield Home में \"Settings from the Mac\" चालू करें और Mac के ENTITY Shield ऐप से गार्ड चालू या बंद करें। जब तक आप इसे चालू न करें, यह बंद रहता है। \"This week\" के आँकड़े अब सही जुड़ते हैं।"
+   "en": "Call Guard and the QR code check are gone, so Shield no longer looks at incoming calls. Home now counts four guards: SMS, Network, Link, and Chat & Email. Your earlier alerts stay as they are.",
+   "hi": "कॉल गार्ड और QR कोड जाँच हटा दिए गए हैं, इसलिए Shield अब आने वाली कॉल नहीं देखता। होम पर अब चार गार्ड गिने जाते हैं: SMS, नेटवर्क, लिंक, और चैट व ईमेल। आपके पुराने अलर्ट वैसे ही रहेंगे।"
   }
  }
 }
