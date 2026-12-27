@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "issued": "2026-12-26T15:55:55Z",
+ "issued": "2026-12-27T04:25:32Z",
  "pack": {
   "version": 1,
   "url": "threat_pack-1.json",
@@ -12,16 +12,16 @@
   }
  },
  "app": {
-  "versionCode": 517,
-  "versionName": "0.5.9",
-  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.5.9/ENTITY-Shield-0.5.9.apk",
-  "sha256": "361c88eb97ac32bca8a7bafda6b695e48d18455303f7fd182352c02cfe3b5ea5",
-  "bytes": 20418536,
+  "versionCode": 518,
+  "versionName": "0.6.0",
+  "url": "https://github.com/kkjjkamal123/ENTITY-Shield-updates/releases/download/v0.6.0/ENTITY-Shield-0.6.0.apk",
+  "sha256": "d19b607d1d176340a458db01b2d919ee407a3d8cfccc898e8e4eb939f2bdddde",
+  "bytes": 20434920,
   "minSdk": 29,
   "critical": false,
   "notes": {
-   "en": "Harmless mail, chats and shared links stay quiet, while Shield catches more real scams than before. Screens are smoother, memory use is lower, and call warnings have their own steps.",
-   "hi": "सामान्य मेल, चैट और शेयर किए गए लिंक पर अब बेवजह चेतावनी नहीं आती, और Shield पहले से ज़्यादा असली धोखे पकड़ता है। स्क्रीन ज़्यादा स्मूद हैं, मेमोरी कम लगती है, और कॉल की चेतावनी में अपने अलग कदम हैं।"
+   "en": "Your Mac can now help look after this phone: turn on \"Settings from the Mac\" in Network, Shield Home, and switch guards from the ENTITY Shield app on your Mac. It stays off until you turn it on. The numbers in This week now add up.",
+   "hi": "अब आपका Mac इस फ़ोन की देखभाल में मदद कर सकता है: Network, Shield Home में \"Settings from the Mac\" चालू करें और Mac के ENTITY Shield ऐप से गार्ड चालू या बंद करें। जब तक आप इसे चालू न करें, यह बंद रहता है। \"This week\" के आँकड़े अब सही जुड़ते हैं।"
   }
  }
 }
